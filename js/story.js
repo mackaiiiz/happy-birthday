@@ -82,12 +82,6 @@
     // notifikasi di lock screen: paling atas = paling baru. Tampil menumpuk di bawah, ketuk untuk membuka daftarnya.
     S().lockNotifs = [
       {
-        app: "calendar",
-        title: "Kalender",
-        body: "Besok · Travel ke Jakarta 04.30",
-        time: "23.40",
-      },
-      {
         app: "gojek",
         title: "Gojek",
         body: "Driver membatalkan pesananmu. Yuk, pesan lagi.",
