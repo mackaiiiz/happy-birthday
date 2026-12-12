@@ -1374,15 +1374,15 @@
       go: { name: "set-location", p: {} },
       auto: () => UI.go("set-location", {}),
     });
-    await E.wait(3000);
+    await E.wait(1000);
     await E.waitFor("settings:profile", {
-      timeout: 25000,
+      timeout: 5000,
       hint: "Cek juga: Pengaturan › Umum › Manajemen VPN & Perangkat",
       every: 9000,
       go: { name: "set-profile", p: {} },
       auto: () => UI.go("set-profile", {}),
     });
-    await E.wait(2500);
+    await E.wait(1000);
     await sayU("ini lu semua? pas lu benerin email gua?");
     await dew("Emailnya memang saya betulkan. Saya orang yang jujur, Na.");
     await dew(
@@ -1415,7 +1415,7 @@
       });
       if (UI.cur.name === "wa-linked") UI.render(true);
     }
-    await E.wait(1800);
+    await E.wait(1000);
     await dew("Lucu, haha.");
     // hadiah 3
     await dew("Galeri.");
