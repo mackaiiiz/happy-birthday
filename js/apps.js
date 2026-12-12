@@ -664,7 +664,7 @@
       <li>Pemeriksaan lanjutan oleh auditor eksternal.</li>
       <li>Peninjauan kembali kerja sama dengan PT Pixelmatra Kreatif.</li>
       <li>Pelaporan kepada pihak berwajib apabila hasil pemeriksaan lanjutan menguatkan temuan ini.</li></ol>
-      <div class="lp-ttd">Bandung, 11 Desember 2026<br>Tim Pemeriksa Internal<br><small>HR · Finance · Sadewa (IT, forensik digital)</small><div class="sig">ttd.</div></div>      <p class="sub">Daftar Lampiran</p>
+      <div class="lp-ttd">Bandung, 11 Desember 2026<br>Tim Pemeriksa Internal<div class="sig">ttd.</div></div>
       <ol class="lp-lamp" type="A"><li>Memo Direksi dan kontrak vendor</li><li>Salinan mutasi rekening Terlapor</li><li>Tangkapan layar percakapan dengan vendor</li><li>Catatan akses sistem dan riwayat berkas</li><li>Dokumentasi pendukung</li></ol>`);
     const total = pages.length;
     return pages.map((h, i) => `<div class="pdfp lp${i === 0 ? ' lp-first' : ''}">${h}<span class="lp-pn">${i + 1}</span></div>`);
