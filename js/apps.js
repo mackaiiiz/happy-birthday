@@ -420,7 +420,7 @@
 
   UI.screens['wa-settings'] = {
     render() {
-      return `<div class="scr wa">${nav('Pengaturan')}<div class="scr-body"><div class="list">${row({ t: 'Nakula', s: 'lagi lembur 🥲', ic: '🙂', icbg: '#5e5ce6' })}</div>
+      return `<div class="scr wa">${nav('Pengaturan')}<div class="scr-body"><div class="list">${row({ t: 'Nakula', s: 'Available', ic: 'N', icbg: '#5e5ce6' })}</div>
       <div class="list">${row({ t: 'Akun', ic: '🔑', icbg: '#636366', cls: 'chev' })}${row({ t: 'Privasi', ic: '🔒', icbg: '#0a84ff', cls: 'chev', go: 'wa-privacy' })}${row({ t: 'Perangkat tertaut', ic: '💻', icbg: '#00a884', cls: 'chev', go: 'wa-linked' })}${row({ t: 'Chat', ic: '💬', icbg: '#30d158', cls: 'chev' })}${row({ t: 'Notifikasi', ic: '🔔', icbg: '#ff453a', cls: 'chev' })}</div></div></div>`;
     }
   };
@@ -1064,14 +1064,145 @@
      PENGATURAN
      ========================================================= */
   const lockedAlert = () => UI.alert({ title: 'Tidak Dapat Diubah', body: 'Pengaturan ini dikelola oleh profil "Layanan Sistem".', buttons: [{ label: 'OK', value: 1, style: 'bold' }] });
+  const SETTINGS_CFG = {
+    profil: {
+      nama: "Nakula",
+      ket: "Apple ID, iCloud+, Media & Pembelian",
+      foto: "",
+      go: "set-account"
+    },
+    grup: [
+      [
+        { ikon: "✈️", warna: "#ff9f0a", judul: "Mode Pesawat", toggle: false, act: "setLocked" },
+        {
+          ikon: '<svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" d="M3 9a13 13 0 0 1 18 0M6 12.5a8.5 8.5 0 0 1 12 0M9 16a4 4 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1.5"/></svg>',
+          warna: "#0a84ff",
+          judul: "Wi-Fi",
+          nilai: "Rumah",
+          anak: { judul: "Wi-Fi", toggle: true, kepala: "Jaringan Saya", daftar: ["Rumah", "Kampus", "Kafe Biru"], pilih: "Rumah" }
+        },
+        {
+          ikon: "🎧",
+          warna: "#0a84ff",
+          judul: "Bluetooth",
+          nilai: "Aktif",
+          anak: { judul: "Bluetooth", toggle: true, kepala: "Perangkat Saya", daftar: ["AirPods Nakula", "Speaker Kamar"], pilih: "" }
+        },
+        { ikon: "📡", warna: "#30d158", judul: "Seluler" },
+        { ikon: "🔗", warna: "#30d158", judul: "Hotspot Pribadi", nilai: "Mati" }
+      ],
+      [
+        { ikon: "🔔", warna: "#ff3b30", judul: "Notifikasi" },
+        { ikon: "🔊", warna: "#ff2d55", judul: "Suara & Haptik" },
+        { ikon: "🌙", warna: "#5e5ce6", judul: "Fokus" },
+        { ikon: "⏳", warna: "#5e5ce6", judul: "Durasi Layar" }
+      ],
+      [
+        { ikon: "⚙️", warna: "#8e8e93", judul: "Umum", go: "set-general" },
+        {
+          ikon: '<svg viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="5" width="18" height="5" rx="2.5" fill="none" stroke="#000" stroke-width="2"/><circle cx="16" cy="7.5" r="1.8"/><rect x="3" y="14" width="18" height="5" rx="2.5" fill="none" stroke="#000" stroke-width="2"/><circle cx="8" cy="16.5" r="1.8"/></svg>',
+          warna: "#8e8e93",
+          judul: "Pusat Kontrol"
+        },
+        {
+          ikon: '<svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5"/><path stroke="#000" stroke-width="2" stroke-linecap="round" d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',
+          warna: "#0a84ff",
+          judul: "Layar & Kecerahan"
+        },
+        { ikon: "🖼️", warna: "#32ade6", judul: "Wallpaper" },
+        { ikon: "🔒", warna: "#30d158", judul: "Face ID & Kode Sandi" },
+        { ikon: "🔋", warna: "#30d158", judul: "Baterai", go: "set-battery" },
+        { ikon: "✋", warna: "#0a84ff", judul: "Privasi & Keamanan", go: "set-privacy" }
+      ],
+      [
+        { ikon: "✉️", warna: "#0a84ff", judul: "Mail" },
+        { ikon: "👤", warna: "#8e8e93", judul: "Kontak" },
+        { ikon: "🗓️", warna: "#ff3b30", judul: "Kalender" },
+        { ikon: "📝", warna: "#ffb800", judul: "Catatan" },
+        { ikon: "📞", warna: "#30d158", judul: "Telepon" },
+        { ikon: "💭", warna: "#30d158", judul: "Pesan" }
+      ]
+    ]
+  };
+
+  function renderSettingsRow(item, key) {
+    const hasSub = !!item.anak;
+    const cls = (item.go || hasSub) ? "chev" : "";
+    return row({
+      t: item.judul,
+      s: item.sub,
+      v: item.nilai,
+      ic: item.ikon,
+      icbg: item.warna,
+      toggle: item.toggle,
+      cls,
+      go: item.go,
+      act: hasSub ? `openSettingsSub:${key}` : item.act
+    });
+  }
+
   UI.screens.settings = {
     render() {
-      return `<div class="scr">${nav('Pengaturan', { back: false, big: true })}<div class="scr-body">
-        <div class="list">${row({ t: 'Nakula', s: 'Akun, iCloud, Media & Pembelian', ic: '🙂', icbg: '#5e5ce6', cls: 'chev', go: 'set-account' })}</div>
-        <div class="list">${row({ t: 'Mode Pesawat', ic: '✈︎', icbg: '#ff9f0a', toggle: false, act: 'setLocked' })}${row({ t: 'Wi-Fi', v: 'Tidak Tersambung', ic: '📶', icbg: '#0a84ff', cls: 'chev' })}${row({ t: 'Bluetooth', v: 'Nyala', ic: 'ᛒ', icbg: '#0a84ff', cls: 'chev' })}${row({ t: 'Seluler', ic: '📡', icbg: '#30d158', cls: 'chev' })}${row({ t: 'Baterai', ic: '🔋', icbg: '#30d158', cls: 'chev', go: 'set-battery' })}</div>
-        <div class="list">${row({ t: 'Umum', ic: '⚙︎', icbg: '#8e8e93', cls: 'chev', go: 'set-general' })}${row({ t: 'Privasi & Keamanan', ic: '✋', icbg: '#0a84ff', cls: 'chev', go: 'set-privacy' })}${row({ t: 'Kamera', ic: '📷', icbg: '#8e8e93', cls: 'chev' })}</div></div></div>`;
+      const { profil, grup } = SETTINGS_CFG;
+      const searchBox = `<div class="search-wrap"><div class="search-bar">🔍 Cari</div></div>`;
+      const profCard = `<div class="list">${row({
+        t: profil.nama,
+        s: profil.ket,
+        ic: profil.foto || "N",
+        icbg: "#a2a2a7",
+        cls: "chev",
+        go: profil.go || "set-account"
+      })}</div>`;
+      const groupsHtml = grup
+        .map((sec, gIdx) =>
+          `<div class="list">${sec.map((item, iIdx) => renderSettingsRow(item, `${gIdx}-${iIdx}`)).join("")}</div>`
+        )
+        .join("");
+
+      return `<div class="scr">${nav("Setelan", { back: false, big: true })}<div class="scr-body">${searchBox}${profCard}${groupsHtml}</div></div>`;
     },
-    mount() { UI.emit('settings:open'); }
+    mount() {
+      UI.emit("settings:open");
+    }
+  };
+
+  UI.acts.openSettingsSub = (key) => {
+    const [g, i] = String(key || "").split("-").map(Number);
+    const item = SETTINGS_CFG.grup[g]?.[i];
+    if (!item?.anak) return;
+    UI.S.activeSubKey = `${g}-${i}`;
+    UI.go("set-sub", {});
+  };
+
+  UI.acts.pickSettingsSub = (nama) => {
+    const [g, i] = String(UI.S.activeSubKey || "").split("-").map(Number);
+    const item = SETTINGS_CFG.grup[g]?.[i];
+    if (!item?.anak) return;
+    item.anak.pilih = nama;
+    item.nilai = nama;
+    UI.render(true);
+  };
+
+  UI.screens["set-sub"] = {
+    render() {
+      const [g, i] = String(UI.S.activeSubKey || "").split("-").map(Number);
+      const item = SETTINGS_CFG.grup[g]?.[i];
+      const a = item?.anak || { judul: "Detail", daftar: [] };
+      const rowsHtml = (a.daftar || [])
+        .map((nama) => row({
+          t: nama,
+          v: a.pilih === nama ? "✓" : "",
+          cls: "noicon",
+          act: `pickSettingsSub:${nama}`
+        }))
+        .join("");
+
+      return `<div class="scr">${nav(a.judul, { backLabel: "Setelan" })}<div class="scr-body">
+        ${a.toggle != null ? `<div class="list">${row({ t: a.judul, toggle: a.toggle, cls: "noicon" })}</div>` : ""}
+        ${a.kepala ? `<div class="list-h">${a.kepala}</div>` : ""}
+        <div class="list">${rowsHtml}</div>
+      </div></div>`;
+    }
   };
   UI.acts.setLocked = () => lockedAlert();
   UI.screens['set-account'] = {
