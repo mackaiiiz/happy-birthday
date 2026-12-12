@@ -84,7 +84,7 @@
       {
         app: "calendar",
         title: "Kalender",
-        body: "Besok · Travel ke Bandung 04.30",
+        body: "Besok · Travel ke Jakarta 04.30",
         time: "23.40",
       },
       {
