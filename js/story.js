@@ -1268,7 +1268,7 @@
       hint: "Baca sampai habis",
       auto: () => UI.emit("mail:end", "dewa"),
     });
-    await E.wait(4000);
+    await E.wait(3000);
     await dew(
       "Sudah kamu baca?",
     );
@@ -1330,7 +1330,7 @@
     });
     E.time(0, 52);
     UI.capTime(1, 7);
-    await E.wait(1500);
+    await E.wait(1000);
     await sayG("ini bukan aku. sumpah bukan aku", {
       speed: "scared",
       ticks: 1,
@@ -1486,7 +1486,7 @@
       go: { name: "album", p: { a: "hidden" } },
       auto: () => UI.go("album", { a: "hidden" }),
     });
-    await E.wait(3000);
+    await E.wait(1000);
     const sid = S().flags.streetPhotoId;
     const idx = S().photos.recent.findIndex((p) => p.id === sid);
     S().flags.zoomHint = true; // tanda "ketuk 2×" berdenyut di ujung gelap foto
@@ -1502,8 +1502,8 @@
       },
     });
     S().flags.zoomHint = false;
-    await E.wait(2500);
-    await E.wait(1500);
+    await E.wait(2000);
+    await E.wait(1000);
     await sayG(
       "guys.. ada orang di foto tadi. dia ngikutin aku dari kantor..",
       { speed: "scared", ticks: 1, deleteAfter: 900 },
