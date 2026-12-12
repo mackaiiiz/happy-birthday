@@ -600,7 +600,7 @@
     const P = (h) => pages.push(h);
     const id = (rows) => `<table class="lp-id">${rows.map(r => `<tr><td>${r[0]}</td><td>:</td><td>${r[1]}</td></tr>`).join('')}</table>`;
     // 1 — sampul
-    P(`<div class="lp-kop"><div class="n">PT ARUNIKA KREASI NUSANTARA</div><div class="a">Gedung Arunika Lt. 3–5, Jl. Asia Afrika No. 88, Bandung 40111<br>Telp. (022) 420-1212 · www.arunika.co.id</div></div>
+    P(`<div class="lp-kop"><div class="n">PT ARUNIKA KREASI NUSANTARA</div><div class="a">Gedung XXX Lt. 3–5, Jl. XXXXXX XXXXX No. 88, Bandung 40111<br>Telp. (022) 420-12XX · www.arunika.co.id</div></div>
       <div class="lp-cover"><div class="t">LAPORAN HASIL PEMERIKSAAN INTERNAL</div>
       <div class="s">Dugaan Penyalahgunaan Dana Kampanye<br>"Akhir Tahun Bersama"</div>
       <div class="no">Nomor: 017/PI-MKT/XII/2026</div>
@@ -611,7 +611,7 @@
     P(`<h4>1. Jenis Kasus</h4>
       <p>Dugaan penggelembungan nilai tagihan (<i>mark-up</i>) vendor dan penerimaan imbalan pribadi dalam pelaksanaan kampanye "Akhir Tahun Bersama" periode Juli sampai Oktober 2026.</p>
       <h4>2. Identitas Terlapor</h4>
-      ${id([['Nama', 'Nakula'], ['Jabatan', 'Senior Marketing Executive'], ['Divisi', 'Marketing'], ['Atasan langsung', 'Tara (Marketing Lead)'], ['Masa kerja', '4 tahun 2 bulan']])}
+      ${id([['Nama', 'Nakula Nalendra'], ['Jabatan', 'Senior Marketing Executive'], ['Divisi', 'Marketing'], ['Atasan langsung', 'Tara Bisma Dwipangga (Marketing Lead)'], ['Masa kerja', '4 tahun 2 bulan']])}
       <h4>3. Dasar Pemeriksaan</h4>
       <ol><li>Temuan selisih anggaran oleh Divisi Finance dalam rekonsiliasi tanggal 13 Oktober 2026.</li>
       <li>Laporan tertulis yang diterima Divisi HR pada tanggal yang sama.</li>
@@ -641,9 +641,9 @@
     P(`<p class="sub">6.3 Jejak sistem</p>
       <p>Catatan akses menunjukkan bahwa setiap perubahan angka pada berkas anggaran dan setiap surel persetujuan dilakukan dari perangkat yang terdaftar atas nama Terlapor, melalui jaringan internet di tempat tinggal Terlapor, dalam rentang waktu empat sampai enam menit sebelum surel persetujuan terkirim (Lampiran D).</p>
       <table class="lp-t"><tr><th>Tanggal</th><th>Perangkat</th><th>Jaringan</th></tr>
-      <tr><td>27-08-2026</td><td>LAPTOP-NAKULA</td><td>Jaringan rumah</td></tr>
-      <tr><td>29-09-2026</td><td>LAPTOP-NAKULA</td><td>Jaringan rumah</td></tr>
-      <tr><td>27-10-2026</td><td>LAPTOP-NAKULA</td><td>Jaringan rumah</td></tr></table>
+      <tr><td>27-08-2026</td><td>DESKTOP-NAKULA</td><td>Jaringan rumah</td></tr>
+      <tr><td>29-09-2026</td><td>DESKTOP-NAKULA</td><td>Jaringan rumah</td></tr>
+      <tr><td>27-10-2026</td><td>DESKTOP-NAKULA</td><td>Jaringan rumah</td></tr></table>
       <p class="sub">6.4 Komunikasi dengan vendor</p>
       <p>Ditemukan tangkapan layar percakapan antara akun WhatsApp Terlapor dan perwakilan vendor yang membahas penyesuaian nilai tagihan serta pengiriman dana ke rekening pribadi. Salinan lengkap terlampir.</p>
       <div class="lp-shot"><i></i><i></i><i></i><i></i><i></i><span>Lampiran C · tangkapan layar percakapan</span></div>`);
