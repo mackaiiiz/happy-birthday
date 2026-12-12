@@ -663,7 +663,7 @@
     [
       2800,
       "juna",
-      "oke. besok gua jemput di pool travel. jangan telat, anjir",
+      "oke. besok gua jemput. jangan telat ya",
       "",
     ],
     [3000, "me", "HAHAHA aman ajaaa", ""],
