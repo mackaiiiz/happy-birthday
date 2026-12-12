@@ -71,7 +71,7 @@
     if (!ensure()) return;
     await Promise.all(FILES.map(async (n) => {
       try {
-        const r = await fetch('assets/audio/' + n + '.mp3', { cache: 'force-cache' });
+        const r = await fetch('assets/audio/' + n + '.mp3', { cache: 'reload' });
         if (!r.ok) return;
         const ab = await r.arrayBuffer();
         buffers[n] = await new Promise((res, rej) => ctx.decodeAudioData(ab, res, rej));
