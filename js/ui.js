@@ -318,15 +318,6 @@
     UI.dark(false);
   };
 
-  /* ---------- tombol screenshot ---------- */
-  UI.shotButton = function (show, label) {
-    const b = $('#shot-btn'); b.hidden = !show;
-    b.onclick = (e) => {
-      e.stopPropagation(); b.hidden = true; UI.flash(); SFX.play('shutter');
-      UI.S.photos.recent.push({ id: 'ss' + Date.now(), art: 'chatShot', cap: 'Sabtu, 12 Des · ' + UI.timeStr() + ' · Tangkapan layar' + (label ? ' (' + label + ')' : '') });
-      UI.emit('screenshot');
-    };
-  };
 
   /* ---------- telepon ---------- */
   const PHONE_SVG = '<svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>';
