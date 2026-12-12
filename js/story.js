@@ -154,7 +154,7 @@
       UI.stack = [{ name: "lock" }];
       UI.render();
     }
-    loop("ambient_street", { vol: 0.3 });
+    loop("ambient_street", "ambient_street", { vol: 0.3 });
     setTimeout(() => {
       if (!E.skip && E.chapterNow === 1) E.sfx("motor_pass");
     }, 5000);
@@ -470,7 +470,7 @@
     E.chapter(3, "Selamat Ulang Tahun");
     E.time(23, 57);
     UI.capTime(23, 59);
-    stopLoop("street", 1);
+    stopLoop("steps", 1);
     if (!E.skip) {
       SFX.play("gate_close");
       SFX.play("gate_lock");
