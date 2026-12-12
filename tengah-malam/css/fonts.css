@@ -1,0 +1,25 @@
+/* =========================================================
+   FONT (semua disertakan di assets/fonts, lisensi SIL OFL / Apache)
+   Ganti font judul: taruh file font kamu (mis. Creepy Away) di
+   assets/fonts/judul.woff2 lalu ubah --font-judul di bawah.
+   ========================================================= */
+@font-face { font-family: "Metal Mania"; src: url(../assets/fonts/metal-mania-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url(../assets/fonts/im-fell-english-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Special Elite"; src: url(../assets/fonts/special-elite-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Rock Salt"; src: url(../assets/fonts/rock-salt-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Oswald"; src: url(../assets/fonts/oswald-latin-400-normal.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Tinos"; src: url(../assets/fonts/tinos-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Tinos"; src: url(../assets/fonts/tinos-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Tinos"; src: url(../assets/fonts/tinos-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+/* font judul pengganti (opsional): aktif kalau file assets/fonts/judul.woff2 ada */
+@font-face { font-family: "Judul Kustom"; src: url(../assets/fonts/judul.woff2) format("woff2"); font-display: swap; }
+:root {
+  --font-judul: "Judul Kustom", "Metal Mania", serif;
+  --font-vintage: "IM Fell English", Georgia, serif;
+  --font-ketik: "Special Elite", "Courier New", monospace;
+  --font-kuas: "Rock Salt", cursive;
+  --font-poster: "Oswald", "Arial Narrow", sans-serif;
+  --font-laporan: "Times New Roman", Tinos, Times, serif;
+}
+
+/* emoji: digambar sebagai gambar dari assets/emoji/ (set Noto/Google, seperti WhatsApp Web). Lihat UI.emojify di js/ui.js */

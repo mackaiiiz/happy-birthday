@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="HAPPY BIRTHDAY — sebuah AU interaktif lewat layar HP Nakula.">
+  <title>HAPPY BIRTHDAY</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/light.css">
+  <link rel="stylesheet" href="css/revisi.css">
+  <link rel="stylesheet" href="css/ios.css">
+</head>
+<body>
+  <!-- ruangan di belakang HP (ikut berkedip saat lampu kamar mati) -->
+  <div id="room"></div>
+
+  <!-- HP -->
+  <main id="device" class="device">
+    <div id="phone" class="phone">
+      <div id="screen" class="screen">
+        <div id="statusbar" class="statusbar">
+          <span id="sb-time" class="sb-time">23.41</span>
+          <span class="sb-island"></span>
+          <span class="sb-right">
+            <span id="sb-dots" class="sb-dots"><i class="dot-green"></i><i class="dot-orange"></i></span>
+            <span class="sb-signal"><i class="on"></i><i></i><i></i><i></i></span>
+            <span class="sb-net">4G</span>
+            <span id="sb-batt" class="sb-batt"><span class="sb-batt-pct">14</span><span class="sb-batt-box"><span class="sb-batt-fill"></span><span class="sb-bolt">⚡</span></span></span>
+          </span>
+        </div>
+
+        <div id="view" class="view"></div>
+
+        <div id="banner-wrap" class="banner-wrap"></div>
+        <div id="hint" class="hint" hidden></div>
+        <div id="thought" class="thought" hidden></div>
+        <div id="overlay" class="overlay" hidden></div>
+        <div id="call" class="call" hidden></div>
+        <button id="shot-btn" class="shot-btn" hidden>📸 Screenshot</button>
+        <div id="flash" class="flash"></div>
+        <div id="dim" class="dim"></div>
+        <div id="glitch" class="glitch" hidden></div>
+        <svg id="crack" class="crack" viewBox="0 0 390 844" preserveAspectRatio="none" hidden></svg>
+        <div id="home-bar" class="home-bar" title="Ke layar utama"></div>
+      </div>
+    </div>
+    <div id="subtitle" class="subtitle" hidden></div>
+  </main>
+
+  <!-- ending: teks di layar hitam -->
+  <section id="ending" class="ending" hidden>
+    <p id="end-line" class="end-line"></p>
+  </section>
+
+  <script src="assets/media.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/apps.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

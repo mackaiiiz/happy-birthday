@@ -1,0 +1,272 @@
+/* =========================================================
+   TENGAH MALAM — MODE TERANG (iOS light + WhatsApp light)
+   Dimuat setelah style.css dan menimpa warnanya.
+   Layar yang memang gelap (layar kunci, kamera, telepon,
+   pemutar foto, PDF, ending) tetap gelap.
+   ========================================================= */
+:root {
+  --text: #000;
+  --muted: #8a8a8e;
+  --sep: rgba(60,60,67,.16);
+  --grp: #f2f2f7;
+  --cell: #ffffff;
+  --cell2: #e9e9eb;
+  --blue: #007aff;
+  --green: #34c759;
+  --orange: #ff9500;
+  --red: #ff3b30;
+  --wa-bg: #efeae2;
+  --wa-head: #ffffff;
+  --wa-in: #ffffff;
+  --wa-out: #d9fdd3;
+  --wa-green: #00a884;
+  --wa-dark: #008069;
+  --wa-text: #111b21;
+  --wa-meta: #667781;
+  --wa-tick: #53bdeb;
+  --emoji: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+html, body { font-family: var(--font); }
+
+/* ---------- dasar layar ---------- */
+.scr { background: var(--grp); color: #000; }
+.screen { background: #f2f2f7; }
+.nav { background: rgba(246,246,248,.92); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: .5px solid rgba(0,0,0,.08); }
+.nav-big { color: #000; }
+.nav-title { color: #000; }
+.list { background: var(--cell); }
+.row { color: #000; }
+.row.chev::after { color: #c4c4c7; }
+.row-ic { color: #fff; }
+.toggle { background: #e9e9ea; }
+.toggle::after { box-shadow: 0 2px 6px rgba(0,0,0,.18), 0 0 0 .5px rgba(0,0,0,.04); }
+.toggle.on { background: var(--green); }
+.pill { background: #e9e9eb; }
+.empty { color: var(--muted); }
+
+/* transisi: layar di bawah sedikit meredup, bayangan lebih lembut */
+@keyframes lvPush { to { transform: translateX(-30%); filter: brightness(.9); } }
+@keyframes enPop { from { transform: translateX(-30%); filter: brightness(.9); } to { transform: none; filter: none; } }
+.scr.en-push, .scr.lv-pop { box-shadow: -6px 0 24px rgba(0,0,0,.16); }
+
+/* ---------- status bar & garis home ---------- */
+.screen.sb-light .statusbar { color: #000; }
+.screen.sb-light .sb-signal i { background: rgba(0,0,0,.22); }
+.screen.sb-light .sb-signal i.on { background: #000; }
+.screen.sb-light .sb-batt-box { border-color: rgba(0,0,0,.4); }
+.screen.sb-light .sb-batt-box::after { background: rgba(0,0,0,.4); }
+.screen.sb-light .sb-batt-fill { background: #000; }
+.screen.sb-light .sb-batt.low .sb-batt-fill { background: var(--red); }
+.screen.sb-light .sb-batt.chg .sb-batt-fill { background: var(--green); }
+.screen.sb-light .home-bar::after { background: rgba(0,0,0,.82); }
+.statusbar, .home-bar::after { transition: color .25s, background .25s; }
+
+/* ---------- banner & notifikasi ---------- */
+.banner { background: rgba(250,250,250,.86); color: #000; box-shadow: 0 10px 30px rgba(0,0,0,.18), 0 0 0 .5px rgba(0,0,0,.06); }
+.banner .t small { color: #6e6e73; }
+.banner .b { color: #1c1c1e; }
+.lnotif { background: rgba(250,250,250,.78); color: #000; }
+.lnotif .t small { color: #6e6e73; }
+.lnotif .b { color: #1c1c1e; }
+
+/* ---------- hint, pikiran, alert ---------- */
+.hint { background: rgba(28,28,30,.9); color: #fff; box-shadow: 0 8px 24px rgba(0,0,0,.25); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.thought { color: #1c1c1e; text-shadow: none; background: rgba(255,255,255,.88); border-radius: 14px; padding: 8px 12px; left: 30px; right: 30px; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.overlay { background: rgba(0,0,0,.28); }
+.alert { background: rgba(242,242,247,.96); color: #000; backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px); }
+.alert-b { color: #1c1c1e; }
+.alert-btns { border-top-color: rgba(60,60,67,.29); }
+.alert-btns button + button { border-left-color: rgba(60,60,67,.29); }
+.shot-btn { background: #1c1c1e; color: #fff; }
+
+/* ---------- WhatsApp: daftar chat ---------- */
+.wa { background: #fff; }
+.wa .nav { background: rgba(255,255,255,.94); border-bottom: 0; }
+.wa .nav-big { font-size: 32px; }
+.wa-search { background: #f0f2f5; color: #8696a0; border-radius: 12px; }
+.wa-tabs span { background: #f0f2f5; color: #54656f; font-weight: 500; }
+.wa-tabs span.on { background: #d9fdd3; color: var(--wa-dark); }
+.wa-arch { color: #54656f; }
+.chatrow { color: var(--wa-text); transition: background .15s; }
+.chatrow:active { background: #f5f6f6; }
+.chatrow .main { border-bottom-color: #e9edef; }
+.chatrow .pv { color: var(--wa-meta); }
+.chatrow .tm { color: var(--wa-meta); }
+.chatrow .tm.unread, .chatrow .pv.typing { color: #25d366; }
+.chatrow .ub { background: #25d366; color: #fff; }
+.av { background: #dfe5e7; }
+
+/* ---------- WhatsApp: ruang chat (seperti WhatsApp asli) ---------- */
+.chat { background: var(--wa-bg); }
+.chat-head { background: rgba(255,255,255,.96); color: var(--wa-text); border-bottom: .5px solid rgba(0,0,0,.08); padding: 50px 6px 8px; gap: 6px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.chat-head .back { color: var(--wa-text); width: 30px; height: 34px; display: flex; align-items: center; justify-content: center; }
+.chat-head .back svg { width: 24px; height: 24px; }
+.chat-head .av { width: 40px; height: 40px; }
+.chat-head .nm { font-size: 17px; font-weight: 600; color: var(--wa-text); }
+.chat-head .st { color: var(--wa-meta); font-size: 13px; }
+.chat-head .st.typing { color: var(--wa-green); }
+.chat-head .icons { color: var(--wa-text); gap: 20px; padding-right: 8px; }
+.chat-head .hic { width: 24px; height: 24px; display: block; }
+.chat-head .hic svg { width: 24px; height: 24px; display: block; }
+
+/* wallpaper doodle */
+.msgs {
+  background-color: var(--wa-bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23000' stroke-opacity='.055' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 28l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z'/%3E%3Cpath d='M98 40c0-6 8-9 12-3 4-6 12-3 12 3 0 7-12 14-12 14s-12-7-12-14z'/%3E%3Ccircle cx='190' cy='36' r='12'/%3E%3Cpath d='M184 34h1M195 34h1M184 41c3 3 9 3 12 0'/%3E%3Cpath d='M228 70a16 16 0 1 1-12-24 12 12 0 0 0 12 24z'/%3E%3Crect x='24' y='96' width='30' height='22' rx='4'/%3E%3Cpath d='M24 104l15 9 15-9'/%3E%3Cpath d='M86 120c8-18 26-18 34 0'/%3E%3Cpath d='M96 108v-8M110 108v-8'/%3E%3Ccircle cx='160' cy='104' r='5'/%3E%3Cpath d='M160 86v8M160 114v8M142 104h8M170 104h8M147 91l5 5M168 112l5 5M147 117l5-5M168 96l5-5'/%3E%3Cpath d='M214 112l20-10v24l-20-10z'/%3E%3Crect x='204' y='108' width='10' height='10' rx='2'/%3E%3Cpath d='M30 170c6-10 18-10 24 0s18 10 24 0'/%3E%3Cpath d='M112 160h24v26h-24zM118 160v-6h12v6'/%3E%3Ccircle cx='190' cy='168' r='14'/%3E%3Cpath d='M190 158v10l7 4'/%3E%3Cpath d='M232 160c-6 0-10 4-10 10 0 8 10 16 10 16s10-8 10-16c0-6-4-10-10-10z'/%3E%3Ccircle cx='232' cy='170' r='3'/%3E%3Cpath d='M28 222l14-14 14 14M34 216v14h16v-14'/%3E%3Cpath d='M90 214c0-8 12-8 12 0v18M102 214c0-8 12-8 12 0v18'/%3E%3Cpath d='M150 236c10-4 22-4 32 0M156 226a10 10 0 0 1 20 0'/%3E%3Cpath d='M214 214l8 8 16-18'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 260px 260px;
+  padding: 8px 10px 10px;
+}
+.day span { background: #fff; color: #54656f; font-size: 12.5px; font-weight: 500; box-shadow: 0 1px .5px rgba(11,20,26,.13); border-radius: 8px; padding: 5px 12px; text-transform: none; }
+.sysmsg span { background: #fff8c5; color: #54656f; box-shadow: 0 1px .5px rgba(11,20,26,.13); border-radius: 8px; }
+
+/* baris pesan: avatar anggota grup di kiri, gelembung membulat, ekor di pesan pertama */
+.mrow { display: flex; align-items: flex-start; gap: 6px; margin-top: 2px; }
+.mrow.first { margin-top: 9px; }
+.mrow.out { justify-content: flex-end; }
+.mrow.new { animation: msgIn .36s var(--ease-ios) both; }
+.mrow.in.new { transform-origin: 0 0; } .mrow.out.new { transform-origin: 100% 0; }
+.mav { width: 30px; flex: none; }
+.mav svg { width: 30px; height: 30px; border-radius: 50%; display: block; }
+.mrow .b { float: none; clear: none; margin: 0; max-width: 78%; }
+.b { padding: 6px 9px 7px 10px; border-radius: 16px; font-size: 16px; line-height: 1.33; color: var(--wa-text); box-shadow: 0 1px .5px rgba(11,20,26,.13); position: relative; }
+.b.in { background: var(--wa-in); border-top-left-radius: 16px; }
+.b.out { background: var(--wa-out); border-top-right-radius: 16px; }
+.b.cont.in, .b.cont.out { border-radius: 16px; }
+.b.in.tail { border-top-left-radius: 4px; }
+.b.out.tail { border-top-right-radius: 4px; }
+.b.in.tail::before, .b.out.tail::before { content: ""; position: absolute; top: 0; width: 10px; height: 13px; }
+.b.in.tail::before { left: -7px; background: var(--wa-in); clip-path: polygon(100% 0, 0 0, 100% 100%); border-top-left-radius: 3px; }
+.b.out.tail::before { right: -7px; background: var(--wa-out); clip-path: polygon(0 0, 100% 0, 0 100%); border-top-right-radius: 3px; }
+.b .from { font-size: 13.5px; font-weight: 600; margin-bottom: 2px; }
+.b .meta { float: right; position: relative; top: 6px; margin: 0 0 0 10px; font-size: 11.5px; color: var(--wa-meta); line-height: 1; gap: 3px; display: inline-flex; align-items: center; white-space: nowrap; }
+.b .ticks { color: #8696a0; letter-spacing: 0; display: inline-flex; }
+.b .ticks.read { color: var(--wa-tick); }
+.b.del { color: var(--wa-meta); font-style: italic; }
+.b .delic { font-style: normal; }
+.b.caps { font-weight: 700; letter-spacing: .01em; }
+.b.ph { padding: 3px 3px 6px; }
+.b .phimg { width: 230px; border-radius: 12px; overflow: hidden; }
+.b .phimg svg { display: block; width: 100%; height: auto; }
+.b.ph .btxt { display: block; }
+.b .phcap { padding: 4px 6px 0; }
+.b.ph .meta { margin-right: 6px; }
+.b.loc { padding: 4px 4px 6px; width: 250px; }
+.b.loc .map { background: #dfe5e7; border-radius: 12px; }
+.b.loc .map::after { background: repeating-linear-gradient(45deg, transparent 0 22px, rgba(0,0,0,.05) 22px 24px), repeating-linear-gradient(-30deg, transparent 0 30px, rgba(255,255,255,.8) 30px 34px); }
+.b.loc.fail .map { background: #f6d7d4; }
+.b.loc.fail .lt { color: #c62828; }
+.spin { border-color: rgba(0,0,0,.15); border-top-color: var(--wa-green); }
+.typing-b { float: none; clear: none; background: var(--wa-in); border-radius: 16px; border-top-left-radius: 4px; box-shadow: 0 1px .5px rgba(11,20,26,.13); padding: 11px 13px; }
+.typing-b i { background: #8696a0; }
+
+/* kolom ketik: pil putih + tombol bulat hijau (mic / kirim) */
+.composer { background: transparent; padding: 6px 8px 30px; gap: 6px; align-items: flex-end; position: relative; }
+.chat .composer::before { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(239,234,226,0), var(--wa-bg) 30%); z-index: -1; }
+.cpill { flex: 1; min-width: 0; display: flex; align-items: flex-end; gap: 2px; background: #fff; border-radius: 24px; padding: 4px 6px; min-height: 48px; box-shadow: 0 1px 1.5px rgba(11,20,26,.14); transition: box-shadow .3s; }
+.cpill.act { box-shadow: 0 1px 1.5px rgba(11,20,26,.14), 0 0 0 2px rgba(0,168,132,.45); }
+.cpill .ci { width: 36px; height: 40px; flex: none; display: flex; align-items: center; justify-content: center; color: #54656f; }
+.cpill .ci svg { width: 24px; height: 24px; }
+.cbox { background: transparent; color: var(--wa-text); padding: 10px 4px; font-size: 17px; min-height: 40px; border-radius: 0; box-shadow: none !important; animation: none !important; }
+.cbox .ph { color: #8696a0; }
+.cbox.ready .ph { color: var(--wa-dark); font-weight: 500; animation: breathe 1.8s ease-in-out infinite; }
+.cbox .caret { background: var(--wa-green); }
+.sendb { width: 48px; height: 48px; background: var(--wa-green); opacity: 1; box-shadow: 0 1px 2px rgba(11,20,26,.2); transition: transform .2s var(--ease-ios), background .2s; position: relative; }
+.sendb .i-mic, .sendb .i-send { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; transition: transform .25s var(--ease-ios), opacity .2s; }
+.sendb svg { width: 22px; height: 22px; }
+.sendb .i-send { opacity: 0; transform: scale(.4) rotate(-40deg); }
+.sendb.on .i-mic { opacity: 0; transform: scale(.4); }
+.sendb.on .i-send { opacity: 1; transform: none; }
+.sendb.on { animation: sendPulse 1.4s ease-in-out infinite; }
+@keyframes sendPulse { 50% { box-shadow: 0 0 0 7px rgba(0,168,132,.18); } }
+.sendb:active { transform: scale(.9); }
+.chat-ro { background: #f0f2f5; color: var(--wa-meta); }
+
+/* keyboard iOS terang */
+.kbd { background: #d1d4d9; padding: 7px 3px 30px; }
+.kk { background: #fff; color: #000; box-shadow: 0 1px 0 #898a8d; border-radius: 5px; font-size: 22px; }
+.kk.w { background: #abb0ba; color: #000; }
+.kk.sp { background: #fff; }
+.kk.send-k { background: var(--blue); color: #fff; }
+.kk.hit { background: #b8bcc4; }
+
+/* info kontak */
+.cinfo { background: var(--grp); }
+.cinfo .big .nm { color: #000; }
+
+/* ---------- Telepon ---------- */
+.contact-list .list-h { color: #8e8e93; }
+.dial-call { background: var(--green); }
+#dial { color: #000; }
+.scr .pad button { background: #e5e5ea; color: #000; }
+.pass .pad button { background: rgba(255,255,255,.16); color: #fff; }
+
+/* ---------- Pesan (SMS) ---------- */
+.sms-th { background: #fff; }
+.imsgs { background: #fff !important; background-image: none !important; }
+.day.ios span { background: none; box-shadow: none; color: #8e8e93; font-weight: 500; }
+.b.imsg { background: #e9e9eb; box-shadow: none; border-radius: 18px; color: #000; }
+.b.imsg.tail::before { display: none; }
+
+/* ---------- Mail ---------- */
+.mail-row { background: #fff; color: #000; }
+.mail-row + .mail-row { border-top-color: var(--sep); }
+.mail-view { background: #fff; min-height: 100%; }
+.mail-from { border-bottom-color: var(--sep); }
+.attach { background: #f2f2f7; }
+.attach .ai.ph { background: #d1d1d6; }
+
+/* ---------- Foto ---------- */
+.pgrid { background: #fff; }
+.pgrid button { background: #e5e5ea; }
+.pgrid .more { background: #d1d1d6; color: #000; }
+.album .cov { background: #e5e5ea; }
+
+/* ---------- Catatan ---------- */
+.notes { background: var(--grp); }
+.notes .nav-back, .notes .nav-act { color: #d6a100; }
+.note-view { background: #fff; color: #000; min-height: 100%; }
+.pwbox i { background: #fff; color: #000; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.minipad button { background: #fff; color: #000; box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+
+/* ---------- Kalender ---------- */
+.cal-days button { color: #000; }
+.cal-days button.today span { color: #fff; }
+.cal-days button.sel span { background: #000; color: #fff; }
+.ev { background: #fff; border-top-color: var(--sep); }
+.ev .et { color: #000; }
+
+/* ---------- Peta ---------- */
+.maps { background: #f3efe8; }
+.map-search { background: rgba(255,255,255,.95); color: #8e8e93; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.map-sheet { background: rgba(255,255,255,.97); color: #000; box-shadow: 0 -4px 20px rgba(0,0,0,.12); }
+.map-sheet .grab { background: #c7c7cc; }
+.route-card .go { color: #fff; }
+
+/* ---------- X ---------- */
+.x { background: #fff; color: #0f1419; }
+.x-banner { background: linear-gradient(135deg, #cfd9de, #eff3f4); }
+.x-prof .av { border-color: #fff; }
+.x-prof .ff b { color: #0f1419; }
+.x-prof .hd, .x-prof .ff, .tw .h span { color: #536471; }
+.x-tabs { border-bottom-color: #eff3f4; }
+.x-tabs span { color: #536471; }
+.x-tabs span.on { color: #0f1419; box-shadow: inset 0 -3px 0 #1d9bf0; }
+.tw, .xn { border-bottom-color: #eff3f4; }
+.xn.new { background: rgba(29,155,240,.08); }
+
+/* ---------- kartu adegan ---------- */
+.scene { background: #fff; color: #000; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.scene-t { color: #1c1c1e; }
+.scene-t.hand { background: #fbf6ea; color: #3a3226; }
+.scene-b { background: #000; color: #fff; }
+
+/* ---------- yang tetap gelap ---------- */
+.lock, .pass, .camera, .viewer { color: #fff; }
+.pdf { color: #fff; }
+.call { color: #fff; }
+.lock .lnotif { color: #000; }
+
+/* emoji khas: semua emoji pakai satu set yang sama di semua perangkat */
+.b, .chatrow, .banner, .lnotif, .cbox, .note-view, .tw, .mail-body, .scene-t { font-family: var(--font); }
+.cbox .ph { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
