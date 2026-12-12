@@ -692,8 +692,9 @@
       return `<div class="scr">${nav('Album', { back: false, big: true })}<div class="scr-body"><div class="albums">
         <button class="album" data-go="album" data-p='{"a":"recent"}'><div class="cov">${cov(s.photos.recent)}</div><div class="an">Terbaru</div><div class="ac">${s.photos.recent.length}</div></button>
         <button class="album" data-act="noFav"><div class="cov">♡</div><div class="an">Favorit</div><div class="ac">0</div></button></div>
+        <div class="list-h">Utilitas</div><div class="list">${s.hiddenAlbum ? row({ t: 'Tersembunyi', v: '214', cls: 'noicon chev', go: 'album', p: { a: 'hidden' }, ic: '👁', icbg: '#ff9f0a' }) : ''}${row({ t: 'Baru Dihapus', v: '0', cls: 'noicon chev' })}</div></div></div>`;
     }
-  };
+  }; 
   UI.acts.noFav = () => UI.thought('(kosong)', 1500);
   UI.screens.album = {
     render(p) {
