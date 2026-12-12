@@ -1424,7 +1424,7 @@
       S().flags.forceGreen = true;
       S().flags.camBusy = true;
     }
-    await E.wait(2500);
+    await E.wait(1500);
     await sayU("wtf, kamera gua nyala sendiri??", { speed: "fast" });
     await dew("Saya cuma mau lihat wajah kamu waktu membuka ini.");
     S().hiddenAlbum = true;
@@ -1486,14 +1486,14 @@
       go: { name: "album", p: { a: "hidden" } },
       auto: () => UI.go("album", { a: "hidden" }),
     });
-    await E.wait(7000);
+    await E.wait(3000);
     const sid = S().flags.streetPhotoId;
     const idx = S().photos.recent.findIndex((p) => p.id === sid);
     S().flags.zoomHint = true; // tanda "ketuk 2×" berdenyut di ujung gelap foto
     await E.waitFor("photo:zoom", {
       test: (d) => d && d.id === sid,
       timeout: 60000,
-      every: 12000,
+      every: 6000,
       hint: "Buka foto jalan tadi di Terbaru, ketuk dua kali di ujung gelap",
       go: { name: "photo", p: { src: "recent", i: Math.max(0, idx) } },
       auto: () => {
@@ -1503,7 +1503,7 @@
     });
     S().flags.zoomHint = false;
     await E.wait(2500);
-    await E.wait(2500);
+    await E.wait(1500);
     await sayG(
       "guys.. ada orang di foto tadi. dia ngikutin aku dari kantor..",
       { speed: "scared", ticks: 1, deleteAfter: 900 },
