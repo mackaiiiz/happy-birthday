@@ -154,7 +154,7 @@
       UI.stack = [{ name: "lock" }];
       UI.render();
     }
-    loop("street", "ambient_street", { vol: 0.14 });
+    loop("ambient_street", { vol: 0.14 });
     setTimeout(() => {
       if (!E.skip && E.chapterNow === 1) E.sfx("motor_pass");
     }, 5000);
