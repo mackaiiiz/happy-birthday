@@ -34,19 +34,19 @@
         status: 'Bima, Juna, Yudis, Kamu',
         messages: [
           { type: 'day', text: 'HARI INI' },
-          m('juna', 'otw bandung. doain ga macet', '09.04'),
+          m('juna', 'otw jakarta. doain ga macet', '09.04'),
           m('bima', '', '09.12', { type: 'photo', photo: 'car', text: '' }),
-          m('bima', 'BYE INDONESIA, BANDUNG AIM KAMINGGGG', '09.12'),
+          m('bima', 'BYE INDONESIA, JAKARTA AIM KAMINGGGG', '09.12'),
           m('yudis', 'aduh bima duduk depan, matilah kita guys', '09.13'),
           m('me', 'hati-hati yaa kalian 🥹 aku nyusul besok subuh', '09.20'),
           m('bima', '', '11.40', { type: 'photo', photo: 'rest', text: '' }),
           m('bima', 'rest area duly mas, baksonya JOSJISS', '11.41'),
           m('yudis', 'bima udah makan 3 kali dari jam 9', '11.42'),
           m('juna', 'ingettttt besok akad jam 8, subuh udah harus di rumah', '16.02'),
-          m('bima', 'Naia udh nyampe bandung blom', '16.05'),
+          m('bima', 'Naia udh nyampe jkt blom', '16.05'),
           m('juna', 'udah. lagi gladi sama penghulu. Aya nangis tiga kali wkwk', '16.06'),
           m('yudis', 'nangis kenapa. nyesel?', '16.07'),
-          m('juna', 'YUDIS', '16.07'),
+          m('juna', 'YUDISSS', '16.07'),
           m('juna', 'Kul, kado lu udah dibungkus belom. Aya nanya terus', '19.15'),
           m('me', 'udah dong. tinggal dikasih pitaaa', '19.22'), 
           m('me', 'kado buat Aya sama Naia, dua-duanya', '19.22'),
@@ -85,7 +85,7 @@
         id: 'tara', kind: 'dm', name: 'Mas Tara', status: 'terakhir dilihat hari ini 22.52', messages: [
           { type: 'day', text: 'SELASA, 10 NOV' },
           m('tara', 'Kul, soal omongan anak-anak, abaikan aja ya. Nanti beres sendiri.', '18.12'),
-          m('me', 'iya mas wkwk, makasih 🙏', '18.20'),
+          m('me', 'iya mas wkwk, makasih', '18.20'),
           { type: 'day', text: 'HARI INI' },
           m('tara', 'Kul, laporan akhir tahun hari ini ya. Senin presentasi. Aman yaa?', '09.30'),
           m('me', 'siap mass', '09.31')
@@ -109,7 +109,7 @@
         id: 'sadewa', kind: 'dm', name: 'Sadewa (IT)', status: 'terakhir dilihat baru saja', number: NUM.sadewa, buried: true, messages: [
           { type: 'day', text: 'JUMAT, 12 DES 2025' },
           m('sadewa', 'Terima kasih untuk malam ini, Nakula. I won\'t forget it.', '20.31'),
-          m('me', 'sama-samaa! makasih juga udah benerin emailku. selamat ulang tahun juga yaa, ternyata kita sama hehe', '20.40')
+          m('me', 'sama-samaa! makasih jugaa. selamat ulang tahun juga yaa, ternyata kita sama hehe', '20.40')
         ]
       }
     };
@@ -245,15 +245,15 @@
     { n: '02', title: 'results', date: 'Sabtu, 27 Desember 2025, 01.12 · Diedit 4 kali', body: 'Tujuh hari. Kamu tidak bilang apa-apa.\n\nMinggu ini kamu buka HP 1.140 kali. Tidak sekali pun ke sini.\n\nSo this is mine, then. Satu kamar di rumah kamu yang kamu sendiri tidak tahu ada.\n\nDi sini saya boleh bilang apa saja.\n\nKamu cantik, Na. Saya tidak pernah bilang itu ke kamu. Jadi saya bilang di sini.' },
     { n: '03', title: "pantry", date: "Senin, 29 Desember 2025, 22.10", body: "Saya ke pantry lagi malam ini. Jam yang sama. Kursi yang sama.\n\nSaya masak mi instan dua bungkus. Satu untuk kamu, kalau kamu datang.\n\nKamu tidak datang.\n\nMinya mengembang sampai dingin. Saya makan dua-duanya. Rasanya tidak enak sama sekali, Na. Tapi saya habiskan, karena itu milik kamu.\n\nBesok saya coba lagi." },
     { n: '04', title: "tahun baru", date: "Kamis, 1 Januari 2026, 00.03", body: "Kembang api.\n\nKamu upload story jam 00.00 tepat. Kamu, Juna, Bima, Yudis, di atap kos Bima. Kamu pakai topi kertas warna emas dan kamu tertawa dengan mulut terbuka lebar sekali.\n\nSaya yang pertama melihat story itu. Sebelum mereka. Sebelum siapa pun.\n\nSaya selalu yang pertama.\n\nHappy new year, cantik. Tahun ini kamu akan mulai melihat saya. I promise." },
-    { n: '05', title: 'hal-hal yang saya tahu', date: 'Rabu, 14 Januari 2026, 22.30 · Diedit 9 kali', body: '- Kamu ketik "wkwk" kalau benar-benar lucu, "HAHAHA" kalau mau orang tahu kamu ketawa.\n- Kamu bilang maaf sebelum bilang halo.\n- Kamu cek tas dua kali sebelum pulang. Dompet, charger, dompet lagi.\n- Kamu beli kopi tiap pagi dan selalu sisa setengah. Kamu lupa makan kalau sedang sibuk. Roti di laci kamu sudah berjamur sejak Senin.\n- Kamu tidur miring ke kiri, menghadap tembok, HP terbuka di atas bantal.\n- Kamu tidak pernah mengunci HP sebelum tidur.\n\nYang terakhir itu favorit saya.\n\nGod, you\'re beautiful when you don\'t know anyone\'s looking. Saya bisa menulis daftar ini sampai pagi.' },
+    { n: '05', title: 'hal-hal yang saya tahu', date: 'Rabu, 14 Januari 2026, 22.30 · Diedit 9 kali', body: '- Kamu ketik "wkwk" kalau benar-benar lucu, "HAHAHA" kalau mau orang tahu kamu ketawa.\n- Kamu bilang maaf meminta sesuatu.\n- Kamu cek tas dua kali sebelum pulang. Dompet, charger, dompet lagi.\n- Kamu beli kopi tiap pagi dan selalu sisa setengah. Kamu lupa makan kalau sedang sibuk. Roti di laci kamu sudah berjamur sejak Senin.\n- Kamu tidur miring ke kiri, menghadap tembok, HP terbuka di atas bantal.\n- Kamu tidak pernah mengunci HP sebelum tidur.\n\nYang terakhir itu favorit saya.\n\nGod, you\'re beautiful when you don\'t know anyone\'s looking. Saya bisa menulis daftar ini sampai pagi.' },
     { n: '06', title: "kopi", date: "Senin, 9 Februari 2026, 08.12", body: "Saya datang jam enam pagi hari ini.\n\nGelas kopi kamu yang kemarin masih di meja. Setengah. Dingin. Ada bekas bibir kamu di pinggirnya.\n\nSaya cuci gelasnya. Saya taruh lagi di tempat yang sama, posisinya sama persis.\n\nKamu datang jam delapan lewat sepuluh. Kamu tidak sadar ada yang berubah.\n\nKamu tidak pernah sadar, Na. Itu yang paling saya suka dari kamu, dan itu juga yang paling saya benci." },
     { n: '07', title: 'empat belas februari', date: 'Sabtu, 14 Februari 2026, 23.58', body: 'Sweater abu-abu. Kamu di kamar seharian.\n\nTidak ada yang kirim apa-apa ke kamu. Sebelas kali kamu buka chat untuk mengecek. Lalu kamu bilang ke Bima "valentine itu kapitalis" dan ketawa, dan taruh HP, dan menatap langit-langit dua puluh menit.\n\nSaya ikut menatap dua puluh menit itu.\n\nSaya mau kirim sesuatu. Tidak jadi. Kamu pasti tanya dari siapa, dan saya harus bohong.\n\nI don\'t want to lie to you.\n\nAneh ya. Kita berdua sendirian malam ini, dan kita tidak tahu satu sama lain sendirian.\n\nWell. Kamu tidak tahu.' },
-    { n: '08', title: 'ketawa kamu', date: 'Kamis, 19 Maret 2026, 00.41 · Diedit 7 kali', body: 'Kamu ketawa di meeting tadi karena Juna. Ketawa yang jelek. Yang asli. Cantik sekali.\n\nSaya dengar rekamannya sembilan belas kali.\n\nSaya tidak tahu dia bilang apa. Saya tidak peduli. Yang saya peduli cuma satu: bukan saya.\n\nKenapa bukan saya.\n\nKENAPA BUKAN SAYA.\n\nSaya bisa lucu, Na. Saya bisa. Kamu cuma tidak pernah kasih saya kesempatan, kamu lewat meja saya kayak lewat tembok.\n\nFuck.\n\nOke. Oke. Saya tidur dulu ya, cantik. Love u.' },
+    { n: '08', title: 'ketawa kamu', date: 'Kamis, 19 Maret 2026, 00.41 · Diedit 7 kali', body: 'Kamu ketawa di meeting tadi karena Juna. Ketawa yang jelek. Yang asli. Cantik sekali.\n\nSaya dengar rekamannya sembilan belas kali.\n\nSaya tidak tahu dia bilang apa. Saya tidak peduli. Yang saya peduli cuma satu: bukan saya.\n\nKenapa bukan saya.\n\nKENAPA BUKAN SAYA.\n\nSaya bisa lucu, Na. Saya bisa. Kamu cuma tidak pernah kasih saya kesempatan, kamu lewat meja saya kayak lewat tembok.\n\nFuck.\n\nOke. Oke. Saya tidur dulu ya, cantik. Love you.' },
     { n: '09', title: "hujan", date: "Kamis, 9 April 2026, 18.30", body: "Hujan deras.\n\nKamu kasih payung kamu ke anak magang yang rumahnya jauh. Kamu sendiri lari ke halte. Basah. Kemeja putih kamu jadi tembus pandang di bahu.\n\nBodoh.\n\nCantik, tapi bodoh.\n\nSaya berdiri di seberang jalan dengan payung. Saya bisa saja menyeberang. Saya bisa saja bilang \"Na, pakai ini.\" Kamu pasti senyum dan bilang \"makasih kak!\" dan lupa nama saya besoknya.\n\nJadi saya diam di sana sampai bus kamu datang.\n\nSaya tidak mau jadi orang yang kamu lupa. Saya mau jadi orang yang tidak bisa kamu lupakan." },
     { n: '10', title: 'lima bulan', date: 'Selasa, 12 Mei 2026, 02.14', body: 'Lima bulan sejak kamu duduk di sebelah saya.\n\nHari ini kamu lewat meja saya delapan kali. Dua kali kamu melihat ke arah saya. Bukan ke saya. Ke ruang server di belakang saya.\n\nKamu tidak pernah melihat saya, Na. Saya sudah mulai terbiasa.\n\nI don\'t think people are supposed to get used to that.\n\nKadang saya buka folder ini dan baca dari awal, dan saya mikir, orang macam apa yang menulis begini. Then I keep writing.\n\nMaaf. Kamu tidak tahu saya minta maaf untuk apa. Itu yang paling menyedihkan.' },
     { n: '11', title: 'bima', date: 'Senin, 22 Juni 2026, 23.15 · Diedit 21 kali', body: 'Dia rangkul bahu kamu waktu makan siang. Sebelas detik. Saya hitung.\n\nDia panggil kamu mas. Dia typo semua kata. Dia berisik dan ceroboh dan kamu lihat dia kayak dia bagian terbaik dari hari kamu.\n\nSaya benci dia.\n\nNo. Saya benci betapa gampangnya buat dia.\n\nI caught myself imagining the office without him. Lebih sepi. Kamu akan cari orang buat diajak ngobrol, dan orang terdekat adalah saya.\n\nSaya tulis ini supaya tetap jadi pikiran.\n\nIt stays a thought.\n\nIt stays a thought.' },
     { n: '12', title: "kalian", date: "Jumat, 17 Juli 2026, 03.22 · Diedit 2 kali", body: "YUDIS BILANG KAMU \"TUA\" DI GRUP DAN KAMU KETAWA.\n\nJUNA MARAHIN KAMU KARENA LUPA MAKAN DAN KAMU BILANG \"IYA BAWEL\" PAKAI EMOT HATI.\n\nBIMA KIRIM VOICE NOTE EMPAT MENIT DAN KAMU DENGAR SAMPAI HABIS. DUA KALI.\n\nSaya kirim kamu satu pesan dan kamu tidak buka selama lima belas hari.\n\nFuck.\n\nFuck fuck fuck.\n\nMaaf. Saya tidak seharusnya menulis seperti itu di sini. Ini tempat untuk kamu. Bukan untuk mereka.\n\nTapi mereka tidak pantas, Na. Mereka tidak tahu kamu seperti saya tahu kamu." },
-    { n: '13', title: 'today i said hello', date: 'Senin, 3 Agustus 2026, 21.40', body: 'Saya chat kamu hari ini. Nomor baru.\n\nKamu balas "halo? maaf ini siapa ya? 😊".\n\nKamu kasih senyum ke orang asing.\n\nNa. NA. Kamu balas saya. Saya baca "halo" itu mungkin seratus kali. Saya tidak bisa tidur.\n\nYou are so careless with your kindness. Kamu tinggalkan di mana-mana, siapa saja boleh pungut.\n\nSaya pungut.' },
+    { n: '13', title: 'today i said hello', date: 'Senin, 3 Agustus 2026, 21.40', body: 'Saya chat kamu hari ini. Nomor baru.\n\nKamu balas "halo? maaf ini siapa ya?".\n\nKamu kasih senyum ke orang asing.\n\nNa. NA. Kamu balas saya. Saya baca "halo" itu mungkin seratus kali. Saya tidak bisa tidur.\n\nYou are so careless with your kindness. Kamu tinggalkan di mana-mana, siapa saja boleh pungut.\n\nSaya pungut.' },
     { n: '14', title: 'lima belas hari', date: 'Kamis, 20 Agustus 2026, 02.03 · Diedit 14 kali', body: 'Kamu blokir saya.\n\nLima belas hari kamu baca dan tidak balas, lalu kamu blokir saya.\n\nKamu bisa bilang tidak suka. Kamu bisa bilang saya bikin kamu takut. I would have understood. Saya tidak bodoh.\n\nTapi kamu tekan satu tombol. Kayak saya spam. Kayak saya paket yang tidak pernah kamu pesan.\n\nKamu pikir kamu siapa.\n\nNo. Bukan begitu. Kamu boleh. Of course you can.\n\nTapi kenapa rasanya kayak kamu yang jahat di sini.\n\nFine. Blokir itu cuma pintu. Saya masih pegang kunci rumahnya.' },
     { n: '15', title: "rumah sakit", date: "Kamis, 27 Agustus 2026, 23.40", body: "Ibu kamu masuk IGD sore ini. Kamu izin pulang cepat, muka kamu pucat sekali.\n\nSaya ikut. Saya duduk di parkiran rumah sakit sampai jam sebelas. Lampu lorong lantai dua. Kamu tidur sambil duduk di kursi plastik.\n\nKamu kelihatan kecil sekali.\n\nJam 23.14 saya buka laptop di mobil. Akun kantor kamu. Satu email. Satu angka.\n\nTidak ada yang akan cek kamu ada di mana malam ini, Na. Tidak ada yang pernah cek.\n\nSemoga ibu kamu cepat sembuh. Saya serius. Saya juga mau kenal beliau suatu hari." },
     { n: '16', title: 'kamu belum kenal saya', date: 'Rabu, 16 September 2026, 23.20', body: 'Nomor kedua. Empat menit kamu blokir.\n\nKamu belajar. Saya juga.\n\nTapi tetap kamu yang paling cantik waktu marah. Jangan tersinggung. Itu fakta.\n\nKamu bilang kamu tidak kenal saya. Itu bukan alasan untuk berhenti, Na. Itu justru alasan untuk lanjut.' },
@@ -267,13 +267,13 @@
     { n: '24', title: "siang", date: "Jumat, 4 Desember 2026, 13.20", body: "Jam makan siang. Kamu di kantor, rapat dengan Mas Tara sampai jam tiga.\n\nSaya pakai kunci serep untuk pertama kali.\n\nKamar kamu kecil. Kasur tidak dirapikan. Ada sweater abu-abu di kursi, yang dari empat belas Februari.\n\nSaya duduk di kasur kamu sepuluh menit. Saya tidak menyentuh apa-apa. Saya cuma ingin tahu rasanya duduk di tempat kamu tidur.\n\nSaya pasang dua hal kecil di kamar ini. Kamu tidak akan menemukannya.\n\nSaya rapikan selimutnya sedikit sebelum keluar. Lalu saya acak lagi. Kamu pasti curiga kalau kasurnya rapi." },
     { n: '25', title: 'rencana', date: 'Senin, 7 Desember 2026, 01.30 · Diedit 33 kali', body: '1. Jumat, Mas Tara minta laporan. Desember dia selalu begitu. Dia pasti bilang iya.\n2. Rusak filenya tiga kali. Dia tidak pernah menyerah di percobaan pertama.\n3. Bus terakhir 23.30.\n4. Gosip dana kampanye sudah jalan sejak Oktober. Tinggal kasih bukti yang cocok. Dia tidak akan bisa membela diri.\n5. Matikan berbagi lokasi. Teman-temannya sedang di jalan ke Bandung.\n6. Dua belas meter.\n7. Kue sebelum 18.47. Lilin. Permohonan.\n8. Tengah malam.\n9. Dia pasti minta tolong ke teman-temannya. Pastikan mereka tidur dengan mengira dia baik-baik saja.\n10. Pintu.\n\nSaya sudah baca daftar ini terlalu sering sampai rasanya seperti kenangan.' },
     { n: '26', title: '18.47', date: 'Jumat, 11 Desember 2026, 18.52', body: 'Saya di kamar kamu. Baunya seperti kamu. Sabun cuci dan kopi yang tidak pernah kamu habiskan.\n\nSaya nyalakan lilin jam 18.47 dan nyanyi. Kamarnya kosong, jadi saya duet dengan tidak ada siapa-siapa.\n\nSaya buat permohonan untuk kita berdua. Saya tidak akan bilang apa. You\'ll find out.\n\nKasur kamu saya rapikan. Kamu pasti sadar. Kamu selalu sadar kalau sesuatu lebih rapi dari yang kamu tinggalkan, lalu kamu memutuskan pasti kamu sendiri yang merapikan.\n\nIt\'s so easy to love you in a room you\'re not in.' },
-    { n: '27', title: 'happy birthday to us', date: 'Sabtu, 12 Desember 2026, 00.00 · Diedit 1 menit lalu', late: true, body: 'Kamu sedang baca ini sekarang.\n\nSaya tahu, karena saya sedang melihat kamu membacanya. Jempol kamu berhenti. Kamu menahan napas.\n\nBernapas, Na.\n\nDua puluh delapan tahun hari ini. Hari yang sama, tahun yang sama. Kamu dengan empat puluh orang dan kue tiga tingkat. Saya dengan mi instan dan lilin di sepotong roti. Lalu sepuluh menit, kamu dan saya.\n\nSetahun saya berusaha mendapatkan sepuluh menit itu kembali.\n\nMalam ini saya tidak minta lagi.\n\nHappy birthday to us.' }
+    { n: '27', title: 'happy birthday to us', date: 'Sabtu, 12 Desember 2026, 00.00 · Diedit 1 menit lalu', late: true, body: 'Kamu sedang baca ini sekarang.\n\nSaya tahu, karena saya sedang melihat kamu membacanya. Jempol kamu berhenti. Kamu menahan napas.\n\nBernapas, Na.\n\nDua puluh delapan tahun hari ini. Hari yang sama, tahun yang sama. Kamu dengan puluhan orang dan kue dua tingkat. Saya dengan mi instan dan lilin di sepotong roti. Lalu sepuluh menit, kamu dan saya.\n\nSetahun saya berusaha mendapatkan sepuluh menit itu kembali.\n\nMalam ini saya tidak minta lagi.\n\nHappy birthday to us.' }
   ];
 
   const CALENDAR = [
     { day: 12, title: 'Ultah aku 🎂', time: 'Sepanjang hari', note: 'Berulang setiap tahun' },
-    { day: 12, title: 'Travel ke Bandung', time: '04.30', note: 'Jemput depan kos' },
-    { day: 12, title: 'Akad Aya dan Naia', time: '08.00', note: 'Bandung · datang jam 7!' },
+    { day: 12, title: 'Travel ke Jakartaaa', time: '04.30', note: 'Bawa basreng' },
+    { day: 12, title: 'Akad Aya dan Naia', time: '08.00', note: 'Jakarta · datang jam 7!' },
     { day: 14, title: 'Presentasi laporan akhir tahun', time: '09.00', note: 'Ruang rapat lt. 3' },
     { day: 3, title: 'Ultah Rani', time: 'Sepanjang hari' },
     { day: 21, title: 'Ultah Dimas', time: 'Sepanjang hari' }
@@ -281,7 +281,7 @@
 
   const X_POSTS = [
     { t: "lembur pas H-1 ulang tahun (nangis darah)", time: "21.12" },
-    { t: "laporan corrupt 3x kocak KENAPASIIIHHHHH aku mulai curiga laptopku punya dendam pribadi", time: "20.45" },
+    { t: "laporan corrupt mulu kocak KENAPASIIIHHHHH aku mulai curiga laptopku punya dendam pribadi", time: "20.45" },
     { t: "kopi pagi ini dingin lagi sebelum sempet diminum #gokil #sikap", time: "Rab" },
     { t: "kenapa semua orang di lantai 3 tiba-tiba diem kalo aku lewat ya....", time: "8 Des" },
     { t: "kemarin ada yang naro roti baru di laci mejaku. yang lama udah dibuang. siapa sih yang baik banget ini", time: "5 Des" },
