@@ -1325,10 +1325,6 @@
       UI.shotButton(true, "chat Sadewa");
       setTimeout(() => UI.shotButton(false), 9000 / E.speed);
     }
-    await E.waitFor("screenshot", {
-      timeout: 9000,
-      auto: () => UI.emit("screenshot"),
-    });
 
     // 5.4b lampiran
     E.thought("(lampirannya…)", 3000);
