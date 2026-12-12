@@ -154,7 +154,7 @@
       UI.stack = [{ name: "lock" }];
       UI.render();
     }
-    loop("ambient_street", "ambient_street", { vol: 0.6 });
+    loop("ambient_street", "ambient_street", { vol: 0.5 });
     setTimeout(() => {
       if (!E.skip && E.chapterNow === 1) E.sfx("motor_pass");
     }, 5000);
@@ -504,9 +504,9 @@
     await bima("hah bkn aku mas...");
     await yudis("bukan. kado gua nyusul. alias belum beli");
     await juna("bukan kita, Kul.");
-    await sayG("oh berarti anak kantor kali ya. mas Tara mungkin..");
+    await sayG("oh berarti anak kantor kali ya..");
     await juna("jangan dimakan dulu. cari tau itu dari siapa");
-    await sayG("iya iya bawel");
+    await sayG("iya iya bawelll");
     await E.wait(3000);
 
     // 3.2 Pukul 00.00
@@ -528,7 +528,7 @@
       "Selamat ulang tahun, Kul. Jangan ga enakan terus sama orang ya, kita semua sayang lu",
       { typing: 800, pre: 100 },
     );
-    await sayG("MAKASIHHH 😭😭😭 love u guys", { caps: true });
+    await sayG("MAKASIHHH 😭😭😭 love u guysss", { caps: true });
     await E.wait(1200);
     await groupCall();
     E.log({
@@ -654,7 +654,7 @@
     [
       2400,
       "me",
-      "semoga.. kita bahagia terus. sama semoga aku bisa tidur cukup wkwk",
+      "semoga.. kita bahagia terus. sama semoga aku bisa tidur cukup hahahaha",
       "",
     ],
     [4600, "yudis", "budak korporatttt", ""],
@@ -672,7 +672,7 @@
     [3200, "yudis", "selamat ulang tahun masss besok aku kasih duren", ""],
     [3600, "bima", "dadah mass jangan lupa boboo", ""],
     [2800, null, "", "[....happy birthday to you...]"],
-    [4200, "juna", "…itu siapa yang nyanyi njir", ""],
+    [4200, "juna", "…itu suara apa njir", ""],
     [3000, "yudis", "itu Bima", ""],
     [1800, "bima", "BUKAN AKU", ""],
     [2000, "juna", "tidur deh. gua matiin ya", ""],
@@ -705,7 +705,7 @@
     const av = (id, label, color) =>
       UI.photo("avatar-" + id, ART.avatar(label, color));
     const people = [
-      { id: "me", name: "Kamu", avatar: av("nakula", "NK", "#03b4ea") },
+      { id: "me", name: "Anda", avatar: av("nakula", "NK", "#03b4ea") },
       { id: "juna", name: "Juna", avatar: av("juna", "Juna", "#ef4444") },
       { id: "bima", name: "Bima", avatar: av("bima", "Bima", "#5e5ce6") },
       { id: "yudis", name: "Yudis", avatar: av("yudis", "Yudis", "#00e823") },
@@ -729,7 +729,7 @@
       if (hung) break;
       UI.callScreen.talk(who);
       const nm =
-        who === "me" ? "Kamu" : who ? (DATA.PEOPLE[who] || {}).name : "";
+        who === "me" ? "Anda" : who ? (DATA.PEOPLE[who] || {}).name : "";
       UI.callScreen.sub(text ? nm + ": " + text : "", note);
       if (i === 24 && !fifth) fifth = SFX.play("hum_fifth", { vol: 0.08 });
       const key = "gc" + String(i + 1).padStart(2, "0");
@@ -767,7 +767,7 @@
     UI.capTime(0, 30);
     // 4.1
     await sayG(
-      "guys tolong.. kuenya dari orang yang neror aku tadi. dia udah pernah masuk kamarku",
+      "guys.. kuenya dari orang yang neror aku tadi. dia udah pernah masuk kamarku..",
       { speed: "scared", typo: true, ticks: 2, deleteAfter: 1100 },
     );
     await E.wait(1800);
@@ -834,7 +834,7 @@
     );
     await dew("Memangnya polisi berguna?");
     await dew(
-      "Laporkan saya hari Senin, Na. Saya ada di meja saya. I always am :)",
+      "Laporkan saya hari Senin, Na. Saya ada di meja saya.",
     );
     await sayU("gua ga takut sama lu");
     await dew(
@@ -940,7 +940,7 @@
     await sayU(
       "itu cuma kue, dew. cuma sopan santun, basa basi. gua bakal ngelakuin itu ke siapa aja",
     );
-    await dew("Jangan.", { typing: 400 });
+    await dew("Jangan gitu.", { typing: 400 });
     await dew("Don't make it small.");
     await dew("Jangan bilang itu bisa ke siapa saja.");
     await dew("It wasn't anyone. Itu saya.");
@@ -981,7 +981,7 @@
     }
     await dew("Kamu tidak ingat muka saya?", { typing: 0 });
     await dew("Kamu tidak ingat muka saya.", { typing: 0, pre: 700 });
-    await dew("You don't remember my face.", { typing: 0, pre: 700 });
+    await dew("Brengsek.", { typing: 0, pre: 700 });
     await dew(
       "Saya ingat kamu beli kopi tiap pagi dan tidak pernah habis, selalu sisa setengah di meja sampai dingin. Saya ingat kamu lupa makan siang setiap dikejar deadline. Saya ingat roti di laci meja kamu, yang kamu biarkan sampai berjamur dua minggu.",
     );
@@ -1036,7 +1036,7 @@
     const key = "sadewa_call" + (i + 1);
     UI.callScreen.sub(
       VOICE[i],
-      SFX.has(key) ? "" : "[napas pelan di seberang]",
+      SFX.has(key) ? "" : "",
     );
     if (SFX.has(key)) {
       const h = SFX.play(key, { vol: 0.5 });
@@ -1157,7 +1157,7 @@
         await E.wait(2500);
       }
     }
-    await dew("Angkat.", { typing: 200 });
+    await dew("Buka.", { typing: 200 });
     await dew("Sekarang.", { typing: 200 });
     await dew("Saya tahu kamu berada di kamar.");
     await dew("Saya tahu kamu sedang membaca pesan ini.");
@@ -1245,7 +1245,7 @@
       time: "00.38",
       unread: true,
       attach: true,
-      body: 'Nakula,\n\nSaya kirim dari email kantor, karena ini satu-satunya alamat yang tidak bisa kamu blokir tanpa harus menjelaskan ke HR.\n\nLet me save you some time tonight.\n\nLaporan yang rusak tiga kali itu saya. Saya punya akses admin ke drive kantor, kamu tahu itu. Saya mau kamu pulang larut, dan sendirian. Lokasi yang tidak bisa dilihat teman-teman kamu, itu saya. Kuenya, saya. Peserta kelima di telepon ulang tahun kamu, that was me too.\n\nTerlampir 214 foto. Sebagian besar dari kamera depan kamu sendiri. Kamu di meja kerja. Kamu di travel pulang kampung. Kamu tidur, berkali-kali. You\'ll recognise them.\n\nDan beberapa yang kamu kira cuma milik kamu sendiri. Kamar kamu, lampu mati, HP bersandar di bantal, malam-malam waktu kamu merasa tidak ada yang melihat. Saya sudah melihat semuanya, Na. Semuanya. Dan kamu cantik. Paling cantik justru di saat-saat itu. I\'m not going to apologise for it.\n\nTapi foto bukan yang paling berbahaya. Itu cuma pembuka.\n\nKamu ingat gosip sejak 13 Oktober? Selisih Rp86 juta di kampanye "Akhir Tahun Bersama". Kamu diam, dan kamu pikir diam itu cukup. Orang-orang melihat kamu diam dan mulai bertanya kenapa. Itu pertanda baik, Na. Itu artinya mereka sudah siap percaya.\n\nIni yang akan mereka terima hari Senin, jam 07.00, di inbox HR, Finance, Kak Tara, dan direktur kamu:\n\nSatu. Tiga bukti transfer dari Pixelmatra ke rekening tabungan atas nama kamu. 3 September, 1 Oktober, 29 Oktober. Tanggalnya sama dengan tiga termin kampanye. Total Rp86 juta.\n\nDua. Percakapan WhatsApp kamu dengan kontak vendor. "Aman kak, 10% kayak biasa." Dengan "hehe" dan emot 🙏 yang selalu kamu pakai. Tidak ada yang akan curiga itu bukan kamu.\n\nTiga. Email persetujuan invoice yang digelembungkan, keluar dari akun kantor kamu. Log login mencatat laptop kamu, IP kos kamu, jam 23.14.\n\nEmpat. Riwayat perubahan file anggaran. Angkanya diubah dari akun kamu.\n\nLima. Semua itu sudah saya susun jadi laporan sembilan halaman. Rapi. Saya lampirkan PDF-nya supaya kamu bisa baca sendiri apa yang akan mereka baca. Saya bangga dengan yang itu.\n\nBrand yang menyewa kamu sebagai wajah kampanye akan memutus kontrak sebelum makan siang. Dua ribu tiga ratus pengikut Instagram kamu akan melihat "Marketing Muda Tersangka Penggelapan" di timeline sebelum kamu sempat sarapan. Ibu kamu akan membaca dari grup arisan. Juna, Bima, dan Yudistira akan membela kamu dua hari, mungkin tiga. Lalu mereka akan membaca log login itu juga.\n\nKamu mau bilang itu bukan kamu? Bilang saja. Ke siapa? HR akan mencatat. Finance akan mencatat. Dan kamu akan menjelaskan bahwa kamu difitnah oleh seseorang di divisi IT yang bahkan tidak kamu ingat mukanya.\n\nCan you hear how that sounds?\n\nIni yang akan terjadi.\n\nKalau kamu buka pintu sebelum jam 02.00, kita duduk di lantai kamar kamu, makan kuenya berdua, dan jadwal pengiriman itu saya batalkan. Tidak ada yang pernah melihat foto-foto ini. Tidak ada gosip yang jadi bukti.\n\nKalau tidak, semuanya terkirim sesuai jadwal. Akun privat kamu tidak akan privat lama.\n\nKamu tahu betapa orang-orang sayang sama kamu, Na. Imagine how quickly that can change.\n\nSaya tidak mau melakukannya. Please, jangan bikin saya melakukannya.\n\nYours, in every way you never agreed to,\nS.',
+      body: 'Nakula,\n\nSaya kirim dari email kantor, karena ini satu-satunya alamat yang tidak bisa kamu blokir tanpa harus menjelaskan ke HR.\n\nLet me save you some time tonight.\n\nLaporan yang rusak tiga kali itu saya. Saya punya akses admin ke drive kantor, kamu tahu itu. Saya mau kamu pulang larut, dan sendirian. Lokasi yang tidak bisa dilihat teman-teman kamu, itu saya. Kuenya, saya. Peserta kelima di telepon ulang tahun kamu, that was me too.\n\nTerlampir 214 foto. Sebagian besar dari kamera depan kamu sendiri. Kamu di meja kerja. Kamu di bus. Kamu tidur, berkali-kali. You\'ll recognise them.\n\nDan beberapa yang kamu kira cuma milik kamu sendiri. Kamar kamu, lampu mati, HP bersandar di bantal, malam-malam waktu kamu merasa tidak ada yang melihat. Saya sudah melihat semuanya, Na. Semuanya. Dan kamu cantik. Paling cantik justru di saat-saat itu. I\'m not going to apologise for it.\n\nTapi foto bukan yang paling berbahaya. Itu cuma pembuka.\n\nKamu ingat gosip sejak 13 Oktober? Selisih Rp86 juta di kampanye "Akhir Tahun Bersama". Kamu diam, dan kamu pikir diam itu cukup. Orang-orang melihat kamu diam dan mulai bertanya kenapa. Itu pertanda baik, Na. Itu artinya mereka sudah siap percaya.\n\nIni yang akan mereka terima hari Senin, jam 07.00, di inbox HR, Finance, Kak Tara, dan direktur kamu:\n\nSatu. Tiga bukti transfer dari Pixelmatra ke rekening tabungan atas nama kamu. 3 September, 1 Oktober, 29 Oktober. Tanggalnya sama dengan tiga termin kampanye. Total Rp86 juta.\n\nDua. Percakapan WhatsApp kamu dengan kontak vendor. Tidak ada yang akan curiga itu bukan kamu.\n\nTiga. Email persetujuan invoice yang digelembungkan, keluar dari akun kantor kamu. Log login mencatat laptop kamu, IP kos kamu, jam 23.14.\n\nEmpat. Riwayat perubahan file anggaran. Angkanya diubah dari akun kamu.\n\nLima. Semua itu sudah saya susun jadi laporan sembilan halaman. Rapi. Saya lampirkan PDF-nya supaya kamu bisa baca sendiri apa yang akan mereka baca. Saya bangga dengan yang itu.\n\nBrand yang menyewa kamu sebagai wajah kampanye akan memutus kontrak sebelum makan siang. Dua ribu tiga ratus pengikut Instagram kamu akan melihat "Karyawan Muda Tersangka Penggelapan" di timeline sebelum kamu sempat sarapan. Ibu kamu akan membaca dari grup arisan. Juna, Bima, dan Yudistira akan membela kamu dua hari, mungkin tiga. Lalu mereka akan membaca log login itu juga.\n\nKamu mau bilang itu bukan kamu? Bilang saja. Ke siapa? HR akan mencatat. Finance akan mencatat. Dan kamu akan menjelaskan bahwa kamu difitnah oleh seseorang di divisi IT yang bahkan tidak kamu ingat mukanya.\n\nCan you hear how that sounds?\n\nIni yang akan terjadi.\n\nKalau kamu buka pintu sebelum jam 02.00, kita duduk di lantai kamar kamu, makan kuenya berdua, dan pengiriman itu saya batalkan. Tidak ada yang pernah melihat foto-foto ini. Tidak ada gosip yang jadi bukti.\n\nKalau tidak, semuanya terkirim sesuai jadwal. Akun privat kamu tidak akan privat lama.\n\nKamu tahu betapa orang-orang sayang sama kamu, Na. Imagine how quickly that can change.\n\nSaya tidak mau melakukannya. Please, jangan buat saya melakukannya.\n\nYours, in every way you never agreed to,\nS.',
     };
     S().mails.unshift(mail);
     S().mailBadge++;
@@ -1276,7 +1276,7 @@
     });
     await E.wait(4000);
     await dew(
-      "Sudah kamu baca. Dua kali. Kamu balik lagi ke bagian log login. Lalu ke bagian ibu kamu.",
+      "Sudah kamu baca?",
     );
     await sayU("itu bukan gua anjing", { speed: "slow" });
     await sayU(
@@ -1363,12 +1363,12 @@
     await sayU("semua yang di laporan itu bohong. lu tau itu kan??", {
       speed: "fast",
     });
-    await dew("i know.", { typing: 1400 });
-    await dew("tapi saya ga butuh itu, kan?");
+    await dew("I know.", { typing: 1400 });
+    await dew("Sayangnya saya tidak butuh itu.");
     await dew("Saya tidak butuh itu benar. Saya cuma butuh mereka percaya.");
     await dew("Dan mereka sudah setengah jalan sejak Oktober.");
     await sayU("BAJINGAN LU DEW", { caps: true, speed: "fast" });
-    await dew("Mm. Selamat ulang tahun juga, Na.");
+    await dew("Mm. Love you too, Na.");
     if (!E.skip) {
       SFX.play("knock_hard", { n: 4 });
       UI.shake();
@@ -1522,7 +1522,7 @@
       "guys.. ada orang di foto tadi. dia ngikutin aku dari kantor..",
       { speed: "scared", ticks: 1, deleteAfter: 900 },
     );
-    await dew("Dua belas meter. Saya sudah bilang.");
+    await dew("Kenapa? Takut?");
     UI.dots({ green: false, orange: false });
     S().flags.forceGreen = false;
 
@@ -1548,7 +1548,7 @@
     S().x.badge++;
     S().x.notifs.unshift({
       who: "@d.1212",
-      t: "mulai mengikuti kamu",
+      t: "mulai mengikuti anda",
       time: E.now(),
       new: true,
     });
@@ -1556,7 +1556,7 @@
       UI.banner({
         app: "x",
         title: "X",
-        body: "@d.1212 mulai mengikuti kamu",
+        body: "@d.1212 mulai mengikuti anda",
         onTap: () => UI.go("x", { tab: "notif" }),
       });
     E.battery(5, true);
@@ -1592,7 +1592,7 @@
     await E.waitFor("note:open", {
       test: (d) => d === lastN.n,
       every: 45000,
-      hint: 'Baca semua catatannya. Yang terakhir: "happy birthday to us"',
+      hint: 'Baca semua catatannya.',
       auto: () => {
         UI.go("note", { f: "na", i: S().notes.na.length - 1 });
       },
@@ -1611,7 +1611,7 @@
     }
     await dew("Sudah selesai. Good.");
     await dew("Kamu pasang gerendel bulan Maret. Saya tahu.");
-    await dew("Saya bawa obeng, Na.");
+    await dew("Saya bawa obeng kok, Na.");
     loop("screw", "screw", { vol: 0.3 });
     await E.wait(7000);
   }
@@ -1671,8 +1671,8 @@
       "You always forget to take care of yourself, Na.",
       "That's what I'm for.",
       "Saya bisa dengar napas kamu dari sini. Cepat sekali.",
-      "Pelan-pelan.",
-      "Saya masuk ya :)",
+      "Pelan-pelan saja.",
+      "Saya masuk, ya.",
     ]) {
       await dew(l, soft);
       if (!E.skip) SFX.vibrate(40);
