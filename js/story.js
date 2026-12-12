@@ -1315,10 +1315,6 @@
     await dew("Saya juga tidak mau begini, Na. Kamu pikir saya senang?");
     await dew("Saya benci diri saya sekarang. Really.");
     await dew("Tapi saya lebih benci kalau kamu pergi.");
-    if (!E.skip) {
-      UI.shotButton(true, "chat Sadewa");
-      setTimeout(() => UI.shotButton(false), 9000 / E.speed);
-    }
 
     // 5.4b lampiran
     E.thought("(lampirannya…)", 3000);
@@ -1672,7 +1668,7 @@
     stopAllLoops();
     SFX.stopAll(0.02);
     SFX.silence(true);
-    await E.wait(3000);
+    await E.wait(500);
     SFX.silence(false);
     SFX.play("door_break", { vol: 1 });
     UI.shake();
