@@ -41,8 +41,6 @@ js/apps.js            semua aplikasi + isi laporan PDF
 js/art.js             ilustrasi bawaan (SVG)
 js/audio.js           suara sintetis pengganti
 js/ui.js, engine.js   mesin game
-docs/PANDUAN-EDIT.md  panduan edit lengkap
-docs/naskah.md        naskah awal (acuan cerita)
 ```
 
 ## Tampilan
