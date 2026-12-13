@@ -1,7 +1,5 @@
 # HAPPY BIRTHDAY
 
-*(judul kerja: TENGAH MALAM)* · by mackeneeze
-
 AU interaktif horor lewat layar HP. Pemain memegang HP Nakula pada malam Jumat, 11 Desember 2026, dari 23.41 sampai 01.20. Semua cerita terjadi lewat chat, telepon, notifikasi, email, dan aplikasi di HP.
 
 Situs statis murni: HTML, CSS, dan JavaScript tanpa build step, tanpa dependensi, tanpa server.
@@ -78,8 +76,6 @@ docs/naskah.md        naskah awal (acuan cerita)
 
 Semua suara sudah berbunyi lewat sintesis Web Audio. Untuk mengganti dengan suara asli, taruh file mp3 dengan nama yang tepat di `assets/audio/`. Daftar lengkap dan isi yang disarankan ada di `assets/audio/README.md`.
 
-Suara Sadewa saat telepon memakai text-to-speech browser kalau file `sadewa_call1–4.mp3` belum ada.
-
 Saat file mp3 belum ada, konsol browser akan menampilkan beberapa pesan 404 dari `assets/audio/`. Itu normal: game sedang mengecek file mana yang tersedia, lalu memakai suara sintetis untuk yang tidak ada.
 
 ## Gambar
@@ -95,8 +91,6 @@ Parameter URL:
 | `?babak=5` | Mulai langsung dari Babak 5 (babak sebelumnya dilewati cepat, isi HP tetap lengkap) |
 | `?speed=3` | Semua jeda 3× lebih cepat |
 | `?auto=1&autostart=1` | Main otomatis dari awal sampai ending (untuk mengecek alur) |
-
-Progres disimpan per babak di browser. Layar awal menampilkan tombol "Lanjutkan dari Babak N".
 
 ## Catatan konten
 
